@@ -20,9 +20,10 @@
       [32, "Private safety plan builder"],
       [26, "AI support guide (OCS AiNpc)"],
     ] },
-    { name: "In progress", countLabel: "2/3", cards: [
-      [2, "Issue 1 — Set Up Flask Backend and SQLite Database"],
-      [4, "Repository verification"],
+    { name: "In progress", countLabel: "3/3", cards: [
+      [36, "Fix the backend deployment"],
+      [38, "Change priority from Safe Passage Heals LA to San Diego"],
+      [39, "Path to Recovery V2.0 Plan"],
     ] },
     { name: "In Review", countLabel: "2", cards: [
       [1, "Set up backend and frontend"],
