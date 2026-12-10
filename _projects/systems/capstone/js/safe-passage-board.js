@@ -5,12 +5,14 @@
   const issueSearchUrl = "https://api.github.com/search/issues?q=project%3AYimingYin1213%2F7&per_page=100";
   const initialCardLimit = 5;
   const boardColumns = [
-    { name: "Parking Lot", countLabel: "3/5", cards: [
-      [10, "Support Simulation – Frontend Page"],
-      [8, "Support Simulation – Scenario Data"],
-      [9, "Support Simulation – API Routes"],
+    { name: "Parking Lot", countLabel: "5/5", cards: [
+      [27, "Interactive healthy-relationships game"],
+      [28, "Spanish version + accessibility pass"],
+      [29, "Volunteer & donation sign-up flow"],
+      [30, "Impact dashboard for SPH"],
+      [34, "Stepping Stones progress tracker"],
     ] },
-    { name: "Todo", countLabel: "4", cards: [
+    { name: "Todo",countLabel: "4", cards: [
       [7, "CPT requirements - Yiming Yin"],
       [16, "Luke Sanders Project Phase Define"],
       [6, "Identify the Relationship to Backend and Brainstorm Improvements"],
