@@ -12,11 +12,13 @@
       [30, "Impact dashboard for SPH"],
       [34, "Stepping Stones progress tracker"],
     ] },
-    { name: "Todo",countLabel: "4", cards: [
-      [7, "CPT requirements - Yiming Yin"],
-      [16, "Luke Sanders Project Phase Define"],
-      [6, "Identify the Relationship to Backend and Brainstorm Improvements"],
-      [15, "Safe Passage Heals 2.0 – Team Capstone Plan"],
+    { name: "Todo",countLabel: "6", cards: [
+      [22, "Real file uploads for Media Submissions"],
+      [23, "Staff review dashboard for media"],
+      [25, "Fake data generator + data privacy plan"],
+      [33, "Anonymous survivor stories wall"],
+      [32, "Private safety plan builder"],
+      [26, "AI support guide (OCS AiNpc)"],
     ] },
     { name: "In progress", countLabel: "2/3", cards: [
       [2, "Issue 1 — Set Up Flask Backend and SQLite Database"],
