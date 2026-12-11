@@ -25,19 +25,35 @@
       [38, "Change priority from Safe Passage Heals LA to San Diego"],
       [39, "Path to Recovery V2.0 Plan"],
     ] },
-    { name: "In Review", countLabel: "2", cards: [
-      [1, "Set up backend and frontend"],
-      [5, "Understanding this Repository Structure"],
+    { name: "In Review", countLabel: "3", cards: [
+      [20, "Deploy the backend so the live site works"],
+      [24, "Community calendar with real SPH events"],
+      [37, "Yiming Yin-CPT Project plan"],
     ] },
     { name: "PR", countLabel: "0", cards: [] },
-    { name: "Done", countLabel: "3", cards: [
+    { name: "Done", countLabel: "18", cards: [
       [11, "CPT Requirements – Support Simulation (Noor)"],
       [14, "CPT Concepts Requirements- Luke Sanders"],
-      [12, "How can I improve myself? – Yiming Yin"],
+      [6, "Identify the Relationship to Backend and Brainstorm Improvements"],
+      [35, "Trimester 1 Prototype Final Refinements Summary"],
+      [31, "Automated backend deploy (Github Actions)"],
+      [1, "Set up backend and frontend"],
+      [10, "Support Simulation – Frontend Page"],
+      [12, "How can I improve myself? - Yiming Yin"],
+      [5, "Understanding this Repository Structure"],
+      [16, "Luke Sanders Project Phase Define"],
+      [8, "Support Simulation – Scenario Data"],
+      [4, "Repository verification"],
+      [7, "CPT requirements - Yiming Yin"],
+      [9, "Support Simulation – API Routes"],
+      [17, "Ideate Issue- Media Privacy"],
+      [18, "Ideate Issue- Media Review"],
+      [19, "Ideate Issue- Media Upload"],
     ] },
-    { name: "Information", countLabel: "2", cards: [
+    { name: "Information", countLabel: "3", cards: [
       [3, "About this repository - Yiming Yin"],
       [13, "Collegeboard AP CSP Vocabulary Table"],
+      [15, "Safe Passage Heals 2.0 – Team Capstone Plan"],
     ] },
   ];
   const snapshotCards = boardColumns.flatMap((column) => column.cards.map(([number, title]) => ({
